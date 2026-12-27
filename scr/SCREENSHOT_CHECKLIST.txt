@@ -1,0 +1,14 @@
+Add genuine screenshots captured during your own execution.
+
+Suggested filenames:
+01_initial_repository_and_main.png
+02_pr_update_branch_and_first_commit.png
+03_second_commit.png
+04_push_and_remote_branch.png
+05_pull_request_opened.png
+06_pull_request_updated_with_two_commits.png
+07_squash_and_merge_confirmation.png
+08_pull_request_merged.png
+
+Capture the real Git Bash or GitHub interface. Do not create or edit images
+to make it appear that an action occurred when it did not.
